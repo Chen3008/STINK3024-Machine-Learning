@@ -1,0 +1,5 @@
+Representation,Model,Best_Params,CV_Mean_Macro_F1,CV_Std_Macro_F1,Test_Accuracy,Test_Macro_Precision,Test_Macro_Recall,Test_Macro_F1,Test_ROC_AUC
+BERT,Logistic Regression,"{""C"": 0.1, ""class_weight"": null}",0.9463,0.003,0.9583,0.9511,0.9441,0.9475,0.9874
+BERT,Linear SVM,"{""C"": 0.1, ""class_weight"": null}",0.9363,0.004,0.9519,0.9417,0.9377,0.9397,0.9842
+BERT,XGBoost,"{""learning_rate"": 0.1, ""max_depth"": 6}",0.9377,0.0041,0.9494,0.9458,0.9262,0.9354,0.985
+BERT,XGBoost (Class-Weighted),"{""max_depth"": 6, ""learning_rate"": 0.1, ""scale_pos_weight"": 2.6142}",0.9392427192186845,0.003421733319813342,0.9498977505112475,0.9391634880725259,0.9351155757888481,0.9371104838169928,0.9857171316042141

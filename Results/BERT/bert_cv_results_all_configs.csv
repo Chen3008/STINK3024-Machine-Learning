@@ -1,0 +1,19 @@
+model,params,mean_test_score,std_test_score,mean_train_score,mean_fit_time,rank_test_score
+Logistic Regression,"{'clf__C': 0.1, 'clf__class_weight': None}",0.9463,0.003,0.9724,1.6851,1
+Logistic Regression,"{'clf__C': 0.1, 'clf__class_weight': 'balanced'}",0.9422,0.0021,0.9687,2.0888,2
+Logistic Regression,"{'clf__C': 1, 'clf__class_weight': None}",0.9359,0.0033,0.9754,2.4735,3
+Logistic Regression,"{'clf__C': 1, 'clf__class_weight': 'balanced'}",0.9326,0.0041,0.9703,2.9042,4
+Logistic Regression,"{'clf__C': 10, 'clf__class_weight': None}",0.9321,0.0046,0.976,2.8119,5
+Logistic Regression,"{'clf__C': 10, 'clf__class_weight': 'balanced'}",0.9272,0.0055,0.9703,3.1463,6
+Linear SVM,"{'clf__C': 0.1, 'clf__class_weight': None}",0.9363,0.004,0.9732,3.8509,1
+Linear SVM,"{'clf__C': 0.1, 'clf__class_weight': 'balanced'}",0.9316,0.0048,0.9683,4.0983,4
+Linear SVM,"{'clf__C': 1, 'clf__class_weight': None}",0.9324,0.005,0.9731,4.3293,2
+Linear SVM,"{'clf__C': 1, 'clf__class_weight': 'balanced'}",0.9277,0.0056,0.9678,4.7023,5
+Linear SVM,"{'clf__C': 10, 'clf__class_weight': None}",0.9322,0.0051,0.9731,4.3277,3
+Linear SVM,"{'clf__C': 10, 'clf__class_weight': 'balanced'}",0.9271,0.006,0.9677,4.6446,6
+XGBoost,"{'learning_rate': 0.05, 'max_depth': 3}",0.9202,0.005,0.9404,2.6517,6
+XGBoost,"{'learning_rate': 0.05, 'max_depth': 6}",0.9337,0.0067,0.9919,4.0088,3
+XGBoost,"{'learning_rate': 0.05, 'max_depth': 9}",0.9268,0.0056,0.9997,8.0945,5
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 3}",0.9359,0.0041,0.962,2.5951,2
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 6}",0.9377,0.0041,0.9999,3.8933,1
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 9}",0.9336,0.0038,1.0,6.5194,4

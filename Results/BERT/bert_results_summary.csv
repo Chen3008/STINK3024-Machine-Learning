@@ -1,0 +1,4 @@
+Representation,Classifier,Best hyperparameters,CV macro F1 (mean),CV macro F1 (std),Test accuracy,Test macro precision,Test macro recall,Test macro F1,Test ROC-AUC,Feature preparation time (s),Classifier training time (s),Total training time (s),Inference time (s),  of which prediction only (s),Hyperparameter tuning time (s)
+BERT,Logistic Regression,"{""C"": 0.1, ""class_weight"": null}",0.9463,0.003,0.9583,0.9511,0.9441,0.9475,0.9874,26.5876,1.6655,28.253,6.3163,0.1021,44.2113
+BERT,Linear SVM,"{""C"": 0.1, ""class_weight"": null}",0.9363,0.004,0.9519,0.9417,0.9377,0.9397,0.9842,26.5876,3.6747,30.2623,6.2526,0.0384,67.7303
+BERT,XGBoost,"{""learning_rate"": 0.1, ""max_depth"": 6}",0.9377,0.0041,0.9494,0.9458,0.9262,0.9354,0.985,26.5876,4.3427,30.9303,6.3128,0.0987,146.6343
